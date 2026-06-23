@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Real Time Chat</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="chat-container">
+
+        <h2>Real-Time Chat App</h2>
+
+        <select id="room">
+        <option value="General">General</option>
+        <option value="Python">Python</option>
+        <option value="Internship">Internship Help</option>
+        </select>
+
+        <h3 id="online-users">
+            Online Users: 0
+        </h3>
+
+        <div id="messages"></div>
+
+        <div class="input-area">
+            <input type="text" id="message" placeholder="Type message...">
+            <button onclick="sendMessage()">Send</button>
+        </div>
+
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.7.2/socket.io.js"></script>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
